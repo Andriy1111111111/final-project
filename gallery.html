@@ -1,0 +1,117 @@
+﻿<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Галерея — IRON GYM</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            background-color: #0B0E14;
+            color: #E0E6ED;
+            text-align: center;
+        }
+        header {
+            background-color: #00D1FF;
+            padding: 35px;
+            color: #0B0E14;
+        }
+        header h1 { margin: 0; font-size: 2.5rem; text-transform: uppercase; }
+        nav {
+            background-color: #151921;
+            padding: 15px;
+            border-bottom: 2px solid #00D1FF;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 20px;
+            font-weight: bold;
+            text-transform: uppercase;
+        }
+        nav a:hover { color: #00D1FF; }
+        .gallery-container {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 40px 20px;
+            gap: 30px;
+        }
+        .photo-card {
+            background: #151921;
+            border: 2px solid #00D1FF;
+            border-radius: 12px;
+            padding: 15px;
+            width: 100%;
+            max-width: 800px;
+            transition: 0.3s;
+        }
+        .photo-card:hover { transform: scale(1.02); }
+        .photo-card img {
+            width: 100%;
+            height: auto;
+            max-height: 500px;
+            object-fit: cover;
+            border-radius: 8px;
+            display: block;
+        }
+        .photo-card p {
+            margin-top: 15px;
+            font-size: 1.2rem;
+            color: #00D1FF;
+            font-weight: bold;
+        }
+        .btn {
+            display: inline-block;
+            margin: 40px 0;
+            padding: 15px 30px;
+            background-color: #00D1FF;
+            color: #0B0E14;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 5px;
+            text-transform: uppercase;
+        }
+        .btn:hover { background-color: white; }
+        footer { padding: 20px; color: #555; font-size: 0.9rem; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>НАША ГАЛЕРЕЯ</h1>
+        <p>IRON GYM — ТВОЯ СИЛА ТУТ</p>
+    </header>
+
+    <nav>
+        <a href="index.html">Головна</a>
+        <a href="gallery.html">Галерея</a>
+        <a href="about.html">Про нас</a>
+    </nav>
+
+    <div class="gallery-container">
+        <div class="photo-card">
+            <img src="1.jpg.jpg" alt="Фото залу 1">
+            <p>СИЛОВА ЗОНА</p>
+        </div>
+
+        <div class="photo-card">
+            <img src="2.jpg.jpg" alt="Фото залу 2">
+            <p>ЗОНА ВІЛЬНИХ ВАГ</p>
+        </div>
+
+        <div class="photo-card">
+            <img src="3.jpg.jpg" alt="Фото залу 3">
+            <p>КАРДІО ТРЕНАЖЕРИ</p>
+        </div>
+    </div>
+
+    <a href="index.html" class="btn">Повернутися на головну</a>
+
+    <footer>
+        <p>© 2026 IRON GYM | Практична робота Андрія</p>
+    </footer>
+
+</body>
+</html>

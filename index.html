@@ -1,0 +1,165 @@
+﻿<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IRON GYM — Твій шлях до сили</title>
+    <style>
+        * { box-sizing: border-box; }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            background-color: #0B0E14;
+            color: #E0E6ED;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+
+        header {
+            background-color: #00D1FF;
+            padding: 45px 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 3rem;
+            text-transform: uppercase;
+            letter-spacing: 5px;
+            color: #0B0E14;
+        }
+
+        header p {
+            margin-top: 5px;
+            font-size: 1rem;
+            text-transform: uppercase;
+            color: #0B0E14;
+        }
+
+        nav {
+            background-color: #151921;
+            border-bottom: 2px solid #00D1FF;
+            min-height: 54px;
+        }
+
+        ul {
+            margin: 0;
+            padding: 0;
+            list-style: none;
+            display: flex;
+            justify-content: center;
+        }
+
+        nav li {
+            width: 120px;
+        }
+
+        nav a {
+            display: block;
+            line-height: 4em;
+            color: white;
+            font-weight: bold;
+            text-align: center;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+
+        nav li a:hover {
+            color: #00D1FF;
+            background-color: #1C232E;
+        }
+
+        .container {
+            display: flex;
+            flex: 1;
+            padding: 50px 5%;
+            gap: 20px;
+            justify-content: center;
+        }
+
+        .box {
+            flex: 1;
+            background-color: #151921;
+            border: 1px solid #00D1FF;
+            border-radius: 12px;
+            padding: 40px 20px;
+            text-align: center;
+            transition: transform 0.3s;
+        }
+
+        .box:hover {
+            transform: translateY(-5px);
+        }
+
+        .icon {
+            font-size: 4rem;
+            display: block;
+            margin-bottom: 20px;
+        }
+
+        .box h2 {
+            color: #00D1FF;
+            font-size: 1.4rem;
+            margin-bottom: 10px;
+            text-transform: uppercase;
+        }
+
+        .box p {
+            color: #ffffff;
+            font-size: 0.9rem;
+            line-height: 1.5;
+        }
+
+        footer {
+            padding: 25px;
+            text-align: center;
+            color: #888;
+            font-size: 0.8rem;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>IRON GYM</h1>
+        <p>СТАВАЙ СИЛЬНІШИМ З КОЖНИМ ДНЕМ</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Головна</a></li>
+            <li><a href="gallery.html">Галерея</a></li>
+            <li><a href="about.html">Про нас</a></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+        <div class="box">
+            <span class="icon">💪</span>
+            <h2>Силова зона</h2>
+            <p>Важкі ваги, штанги та професійні тренажери для побудови м'язів.</p>
+        </div>
+
+        <div class="box">
+            <span class="icon">🏃‍♂️</span>
+            <h2>Кардіо</h2>
+            <p>Сучасні бігові доріжки та еліптичні тренажери для витривалості.</p>
+        </div>
+
+        <div class="box">
+            <span class="icon">🧘</span>
+            <h2>Йога та стретчинг</h2>
+            <p>Гармонія тіла та розуму, покращення гнучкості та відновлення.</p>
+        </div>
+    </div>
+
+    <footer>
+        <p>© 2026 Ліцей "Львівський"</p>
+        <p>Практична робота: Підбір кольорової палітри (info.html)</p>
+        <p>Створено учнем 10-А класу (Андрієм)</p>
+    </footer>
+
+</body>
+</html>
